@@ -917,9 +917,9 @@ DTSTAMP:20261219T120000Z
 DTSTART;TZID=America/Sao_Paulo:20270701T183000
 DTEND;TZID=America/Sao_Paulo:20270701T184500
 SUMMARY:📲 Story: Telas nas férias
-DESCRIPTION:Educativo · Julho: Férias e Dia do Pediatra\n\nO tempo de t
- ela recomendado para cada idade.\n\nMelhor horário: 18h30.\nPlano compl
- eto: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+DESCRIPTION:Educativo · Julho: Férias\n\nO tempo de tela recomendado pa
+ ra cada idade.\n\nMelhor horário: 18h30.\nPlano completo: https://claud
+ e.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hora de postar: Telas nas férias
@@ -937,9 +937,9 @@ DTSTAMP:20261219T120000Z
 DTSTART;TZID=America/Sao_Paulo:20270708T183000
 DTEND;TZID=America/Sao_Paulo:20270708T184500
 SUMMARY:📲 Story: Viagem: a maletinha de saúde
-DESCRIPTION:Educativo · Julho: Férias e Dia do Pediatra\n\nO que levar\
- , e combinar remédios com a pediatra.\n\nMelhor horário: 18h30.\nPlano
-  completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+DESCRIPTION:Educativo · Julho: Férias\n\nO que levar\, e combinar com a
+  médica da criança os remédios da viagem.\n\nMelhor horário: 18h30.\
+ nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hora de postar: Viagem: a maletinha de saúde
@@ -957,10 +957,10 @@ DTSTAMP:20261219T120000Z
 DTSTART;TZID=America/Sao_Paulo:20270715T183000
 DTEND;TZID=America/Sao_Paulo:20270715T184500
 SUMMARY:📲 Story: Caixinha de dúvidas de férias
-DESCRIPTION:Interação · Julho: Férias e Dia do Pediatra\n\nResponda n
- as sextas seguintes.\n\nEste usa figurinha: poste pelo app do Instagram.
- \n\nMelhor horário: 18h30.\nPlano completo: https://claude.ai/artifact/
- Ltg61T9YGVsuBubs4ykyyW
+DESCRIPTION:Interação · Julho: Férias\n\nResponda nas sextas seguinte
+ s.\n\nEste usa figurinha: poste pelo app do Instagram.\n\nMelhor horári
+ o: 18h30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4y
+ kyyW
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hora de postar: Caixinha de dúvidas de férias
@@ -978,9 +978,9 @@ DTSTAMP:20261219T120000Z
 DTSTART;TZID=America/Sao_Paulo:20270722T183000
 DTEND;TZID=America/Sao_Paulo:20270722T184500
 SUMMARY:📲 Story: Brincadeiras sem tela
-DESCRIPTION:Educativo · Julho: Férias e Dia do Pediatra\n\n5 ideias sim
- ples para fazer em casa.\n\nMelhor horário: 18h30.\nPlano completo: htt
- ps://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+DESCRIPTION:Educativo · Julho: Férias\n\n5 ideias simples para fazer em
+  casa.\n\nMelhor horário: 18h30.\nPlano completo: https://claude.ai/art
+ ifact/Ltg61T9YGVsuBubs4ykyyW
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hora de postar: Brincadeiras sem tela
@@ -997,18 +997,19 @@ UID:story-20270727-47@saude-infantil
 DTSTAMP:20261219T120000Z
 DTSTART;TZID=America/Sao_Paulo:20270727T183000
 DTEND;TZID=America/Sao_Paulo:20270727T184500
-SUMMARY:📲 Story: Dia do Pediatra
-DESCRIPTION:Data comemorativa · Julho: Férias e Dia do Pediatra\n\nBast
- idor pessoal: por que você escolheu a pediatria.\n\nMelhor horário: 18
- h30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+SUMMARY:📲 Story: Bastidores: por que escolhi cuidar de crianças
+DESCRIPTION:Interação · Julho: Férias\n\nStory pessoal\, com foto sua
+  no consultório.\n\nMelhor horário: 18h30.\nPlano completo: https://cl
+ aude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Hora de postar: Dia do Pediatra
+DESCRIPTION:Hora de postar: Bastidores: por que escolhi cuidar de crianç
+ as
 TRIGGER:-PT15M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Postar agora: Dia do Pediatra
+DESCRIPTION:Postar agora: Bastidores: por que escolhi cuidar de crianças
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
@@ -1018,9 +1019,9 @@ DTSTAMP:20261219T120000Z
 DTSTART;TZID=America/Sao_Paulo:20270728T183000
 DTEND;TZID=America/Sao_Paulo:20270728T184500
 SUMMARY:📲 Story: Dia Mundial contra as Hepatites
-DESCRIPTION:Data comemorativa · Julho: Férias e Dia do Pediatra\n\nA va
- cina de hepatite B logo ao nascer.\n\nMelhor horário: 18h30.\nPlano com
- pleto: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+DESCRIPTION:Data comemorativa · Julho: Férias\n\nA vacina de hepatite B
+  logo ao nascer.\n\nMelhor horário: 18h30.\nPlano completo: https://cla
+ ude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hora de postar: Dia Mundial contra as Hepatites
