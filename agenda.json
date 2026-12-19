@@ -1,0 +1,10 @@
+{
+  "observacao": "Stories que a tarefa diaria publica sozinha. Natal 2026 e Ano Novo 2027 tem tarefas proprias e nao entram aqui.",
+  "stories": [
+    {"data": "2027-01-04", "titulo": "Dica: Água no verão", "arte": "artes/2027-01-04-agua-no-verao.jpg"},
+    {"data": "2027-01-11", "titulo": "É amanhã! Teste do Olhinho", "arte": "artes/2027-01-11-e-amanha.jpg"},
+    {"data": "2027-01-18", "titulo": "Dica: Sol com segurança", "arte": "artes/2027-01-18-sol-com-seguranca.jpg"},
+    {"data": "2027-01-25", "titulo": "Dica: Piscina segura", "arte": "artes/2027-01-25-piscina-segura.jpg"},
+    {"data": "2027-01-27", "titulo": "Calor: sinais de desidratação", "arte": "artes/2027-01-27-sinais-de-desidratacao.jpg"}
+  ]
+}
