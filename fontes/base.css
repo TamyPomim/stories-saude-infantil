@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+*{box-sizing:border-box}
+body{margin:0}
+.s{width:1080px;height:1920px;padding:170px 96px 120px;background:#F2D6DA;font-family:'Montserrat',sans-serif;color:#974D69;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;overflow:hidden}
+.c1{position:absolute;left:-220px;top:-220px;width:620px;height:620px;border-radius:50%;background:#C55274;opacity:.12}
+.c2{position:absolute;right:-260px;bottom:-260px;width:760px;height:760px;border-radius:50%;background:#974D69;opacity:.12}
+.in{position:relative;display:flex;flex-direction:column;align-items:center;width:100%;flex:1}
+.logo{width:540px;height:234px;object-fit:contain}
+.pill{margin-top:30px;background:#974D69;color:#fff;font-weight:700;font-size:34px;letter-spacing:8px;padding:18px 44px;border-radius:999px}
+.big{font-weight:800;color:#C55274;letter-spacing:-2px;line-height:1.02}
+.msg{font-weight:500;font-size:44px;line-height:1.45;max-width:860px}
+.sig{font-weight:700;font-size:40px;color:#C55274}
+.bar{width:120px;height:6px;border-radius:3px;background:#C55274;margin-bottom:34px}
+.loc{font-weight:600;font-size:30px;letter-spacing:2px}
+.dot{position:absolute;border-radius:50%;background:#fff}
+.box{background:#FCF5F6;border-radius:40px;width:100%;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;color:#C9879D;font-weight:500;font-size:40px;text-align:center;padding:40px}
+.h2{font-weight:800;color:#C55274;font-size:96px;line-height:1.04;letter-spacing:-2px}
+.lst{text-align:left;width:100%;display:flex;flex-direction:column;gap:16px}
+.lst div{background:#FCF5F6;border-radius:30px;padding:20px 30px;font-size:40px;font-weight:600;display:flex;gap:22px;align-items:center}
+.lst b{flex:none;width:58px;height:58px;border-radius:50%;background:#C55274;color:#fff;display:flex;align-items:center;justify-content:center;font-size:30px}
+.hint{font-size:30px;font-weight:600;color:#974D69;opacity:.8}

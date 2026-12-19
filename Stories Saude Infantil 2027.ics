@@ -1,0 +1,1752 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saude Infantil//Stories 2027//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stories Saúde Infantil
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VTIMEZONE
+TZID:America/Sao_Paulo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0300
+TZOFFSETTO:-0300
+TZNAME:-03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:story-20261225-0@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20261225T100000
+DTEND;TZID=America/Sao_Paulo:20261225T101500
+SUMMARY:📲 Story: Feliz Natal
+DESCRIPTION:Poste a arte "Story Natal 2026".\nMelhor horário: de manhã\
+ , antes do almoço de Natal.\n\nPlano completo: https://claude.ai/artifa
+ ct/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Feliz Natal
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Feliz Natal
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270101-1@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270101T100000
+DTEND;TZID=America/Sao_Paulo:20270101T101500
+SUMMARY:📲 Story: Feliz 2027
+DESCRIPTION:Arte pronta · Janeiro: Verão e Teste do Olhinho\n\nA arte d
+ e Ano Novo já está pronta. Poste logo cedo.\n\nArte pronta: "Story Ano
+  Novo 2027".\n\nMelhor horário: 10h00.\nPlano completo: https://claude.
+ ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Feliz 2027
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Feliz 2027
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270107-2@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270107T183000
+DTEND;TZID=America/Sao_Paulo:20270107T184500
+SUMMARY:📲 Story: "Em breve": Teste do Olhinho
+DESCRIPTION:Campanha · Janeiro: Verão e Teste do Olhinho\n\nFigurinha C
+ ontagem regressiva para 12/01.\n\nEste usa figurinha: poste pelo app do 
+ Instagram.\n\nMelhor horário: 18h30.\nPlano completo: https://claude.ai
+ /artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: "Em breve": Teste do Olhinho
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: "Em breve": Teste do Olhinho
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270108-3@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270108T183000
+DTEND;TZID=America/Sao_Paulo:20270108T184500
+SUMMARY:📲 Story: Enquete: seu bebê fez o Teste do Olhinho?
+DESCRIPTION:Interação · Janeiro: Verão e Teste do Olhinho\n\nSim / N
+ ão / Não sei.\n\nEste usa figurinha: poste pelo app do Instagram.\n\nM
+ elhor horário: 18h30.\nPlano completo: https://claude.ai/artifact/Ltg61
+ T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Enquete: seu bebê fez o Teste do Olhinho?
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Enquete: seu bebê fez o Teste do Olhinho?
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270111-4@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270111T183000
+DTEND;TZID=America/Sao_Paulo:20270111T184500
+SUMMARY:📲 Story: "É amanhã!"
+DESCRIPTION:Campanha · Janeiro: Verão e Teste do Olhinho\n\nRepost da c
+ ontagem regressiva.\n\nMelhor horário: 18h30.\nPlano completo: https://
+ claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: "É amanhã!"
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: "É amanhã!"
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270112-5@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270112T183000
+DTEND;TZID=America/Sao_Paulo:20270112T184500
+SUMMARY:📲 Story: Lançamento do Teste do Olhinho
+DESCRIPTION:Campanha · Janeiro: Verão e Teste do Olhinho\n\nStory com f
+ igurinha Link do WhatsApp\, junto com o Reel.\n\nEste usa figurinha: pos
+ te pelo app do Instagram.\n\nMelhor horário: 18h30.\nPlano completo: ht
+ tps://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Lançamento do Teste do Olhinho
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Lançamento do Teste do Olhinho
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270115-6@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270115T183000
+DTEND;TZID=America/Sao_Paulo:20270115T184500
+SUMMARY:📲 Story: Você perguntou: Teste do Olhinho
+DESCRIPTION:Interação · Janeiro: Verão e Teste do Olhinho\n\nResponda
+  2 ou 3 dúvidas da caixinha. Repita na semana até 19/01.\n\nEste usa f
+ igurinha: poste pelo app do Instagram.\n\nMelhor horário: 18h30.\nPlano
+  completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Você perguntou: Teste do Olhinho
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Você perguntou: Teste do Olhinho
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270120-7@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270120T183000
+DTEND;TZID=America/Sao_Paulo:20270120T184500
+SUMMARY:📲 Story: Protetor solar: a partir de que idade?
+DESCRIPTION:Educativo · Janeiro: Verão e Teste do Olhinho\n\nQuiz com 3
+  opções\, resposta no story seguinte.\n\nEste usa figurinha: poste pel
+ o app do Instagram.\n\nMelhor horário: 18h30.\nPlano completo: https://
+ claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Protetor solar: a partir de que idade?
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Protetor solar: a partir de que idade?
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270127-8@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270127T183000
+DTEND;TZID=America/Sao_Paulo:20270127T184500
+SUMMARY:📲 Story: Calor: sinais de desidratação
+DESCRIPTION:Educativo · Janeiro: Verão e Teste do Olhinho\n\nLista curt
+ a do que observar e quando procurar atendimento.\n\nMelhor horário: 18h
+ 30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Calor: sinais de desidratação
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Calor: sinais de desidratação
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270201-9@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270201T183000
+DTEND;TZID=America/Sao_Paulo:20270201T184500
+SUMMARY:📲 Story: Checklist da volta às aulas
+DESCRIPTION:Educativo · Fevereiro: Volta às aulas: venda dos cardápios
+  de lancheira\n\nCaderneta de vacinação em dia\, consulta de rotina\, 
+ sono. Feche com "quarta tem enquete sobre lancheira".\n\nMelhor horário
+ : 18h30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4yk
+ yyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Checklist da volta às aulas
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Checklist da volta às aulas
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270203-10@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270203T183000
+DTEND;TZID=America/Sao_Paulo:20270203T184500
+SUMMARY:📲 Story: Gancho: o que não falta na lancheira?
+DESCRIPTION:Venda · Fevereiro: Volta às aulas: venda dos cardápios de 
+ lancheira\n\nEnquete Fruta / Sanduíche / Biscoito / Suco. No story segu
+ inte\, figurinha Perguntas: "qual sua maior dificuldade com a lancheira?
+ "\n\nArte pronta: "Venda 1 - 03-02 Enquete lancheira".\n\nEste usa figur
+ inha: poste pelo app do Instagram.\n\nMelhor horário: 18h30.\nPlano com
+ pleto: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Gancho: o que não falta na lancheira?
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Gancho: o que não falta na lancheira?
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270204-11@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270204T183000
+DTEND;TZID=America/Sao_Paulo:20270204T184500
+SUMMARY:📲 Story: Resultado da enquete + 1 dica
+DESCRIPTION:Venda · Fevereiro: Volta às aulas: venda dos cardápios de 
+ lancheira\n\nMostre o resultado\, comente sem julgar e dê uma dica prá
+ tica de montagem. Feche com "amanhã tenho uma novidade para quem quer f
+ acilitar a rotina".\n\nArte pronta: "Venda 2 - 04-02 Resultado e dica".\
+ n\nMelhor horário: 18h30.\nPlano completo: https://claude.ai/artifact/L
+ tg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Resultado da enquete + 1 dica
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Resultado da enquete + 1 dica
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270205-12@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270205T183000
+DTEND;TZID=America/Sao_Paulo:20270205T184500
+SUMMARY:📲 Story: Oferta: cardápios de lancheira
+DESCRIPTION:Venda · Fevereiro: Volta às aulas: venda dos cardápios de 
+ lancheira\n\nMostre o material por dentro (2 ou 3 telas). Figurinha Link
+  do WhatsApp. Se quiser\, uma condição especial até 12/02.\n\nArte pr
+ onta: "Venda 3 - 05-02 Oferta cardapios".\n\nEste usa figurinha: poste p
+ elo app do Instagram.\n\nMelhor horário: 18h30.\nPlano completo: https:
+ //claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Oferta: cardápios de lancheira
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Oferta: cardápios de lancheira
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270206-13@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270206T183000
+DTEND;TZID=America/Sao_Paulo:20270206T184500
+SUMMARY:📲 Story: Carnaval com crianças
+DESCRIPTION:Educativo · Fevereiro: Volta às aulas: venda dos cardápios
+  de lancheira\n\nCalor\, água\, protetor\, fantasia fresca e cuidado co
+ m objetos pequenos.\n\nMelhor horário: 18h30.\nPlano completo: https://
+ claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Carnaval com crianças
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Carnaval com crianças
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270208-14@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270208T183000
+DTEND;TZID=America/Sao_Paulo:20270208T184500
+SUMMARY:📲 Story: Atendimento no Carnaval
+DESCRIPTION:Aviso · Fevereiro: Volta às aulas: venda dos cardápios de 
+ lancheira\n\nHorários de 08 a 10/02 (Carnaval e Quarta de Cinzas).\n\nM
+ elhor horário: 18h30.\nPlano completo: https://claude.ai/artifact/Ltg61
+ T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Atendimento no Carnaval
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Atendimento no Carnaval
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270210-15@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270210T183000
+DTEND;TZID=America/Sao_Paulo:20270210T184500
+SUMMARY:📲 Story: Você perguntou: lancheira
+DESCRIPTION:Venda · Fevereiro: Volta às aulas: venda dos cardápios de 
+ lancheira\n\nResponda 2 dúvidas da caixinha do dia 03. Na última tela\
+ , o link dos cardápios.\n\nArte pronta: "Venda 4 - 10-02 Voce perguntou
+  lancheira".\n\nEste usa figurinha: poste pelo app do Instagram.\n\nMelh
+ or horário: 18h30.\nPlano completo: https://claude.ai/artifact/Ltg61T9Y
+ GVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Você perguntou: lancheira
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Você perguntou: lancheira
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270212-16@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270212T183000
+DTEND;TZID=America/Sao_Paulo:20270212T184500
+SUMMARY:📲 Story: Último dia da condição especial
+DESCRIPTION:Venda · Fevereiro: Volta às aulas: venda dos cardápios de 
+ lancheira\n\nLembrete com contagem regressiva. Se tiver\, print de mensa
+ gem de uma mãe que comprou\, só com autorização dela.\n\nArte pronta
+ : "Venda 5 - 12-02 Ultima chamada".\n\nMelhor horário: 18h30.\nPlano co
+ mpleto: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Último dia da condição especial
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Último dia da condição especial
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270215-17@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270215T183000
+DTEND;TZID=America/Sao_Paulo:20270215T184500
+SUMMARY:📲 Story: Fevereiro Laranja: leucemia
+DESCRIPTION:Data comemorativa · Fevereiro: Volta às aulas: venda dos ca
+ rdápios de lancheira\n\nSinais que merecem consulta\, sem alarmismo.\n\
+ nMelhor horário: 18h30.\nPlano completo: https://claude.ai/artifact/Ltg
+ 61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Fevereiro Laranja: leucemia
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Fevereiro Laranja: leucemia
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270222-18@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270222T183000
+DTEND;TZID=America/Sao_Paulo:20270222T184500
+SUMMARY:📲 Story: Dengue: repelente em criança
+DESCRIPTION:Educativo · Fevereiro: Volta às aulas: venda dos cardápios
+  de lancheira\n\nQuiz sobre idade e tipo de repelente.\n\nEste usa figur
+ inha: poste pelo app do Instagram.\n\nMelhor horário: 18h30.\nPlano com
+ pleto: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dengue: repelente em criança
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dengue: repelente em criança
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270304-19@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270304T183000
+DTEND;TZID=America/Sao_Paulo:20270304T184500
+SUMMARY:📲 Story: Dia Mundial da Obesidade
+DESCRIPTION:Data comemorativa · Março: Alimentação e Páscoa\n\nMovim
+ ento\, sono e telas. Tom acolhedor\, nada de culpa.\n\nMelhor horário: 
+ 18h30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyy
+ W
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia Mundial da Obesidade
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia Mundial da Obesidade
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270308-20@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270308T183000
+DTEND;TZID=America/Sao_Paulo:20270308T184500
+SUMMARY:📲 Story: Dia da Mulher: para as mães
+DESCRIPTION:Data comemorativa · Março: Alimentação e Páscoa\n\nHomen
+ agem curta às mães que acompanham seu perfil.\n\nMelhor horário: 18h3
+ 0.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia da Mulher: para as mães
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia da Mulher: para as mães
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270315-21@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270315T183000
+DTEND;TZID=America/Sao_Paulo:20270315T184500
+SUMMARY:📲 Story: Caixinha: introdução alimentar
+DESCRIPTION:Interação · Março: Alimentação e Páscoa\n\nColete dúv
+ idas e responda com o seu Guia de introdução alimentar.\n\nEste usa fi
+ gurinha: poste pelo app do Instagram.\n\nMelhor horário: 18h30.\nPlano 
+ completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Caixinha: introdução alimentar
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Caixinha: introdução alimentar
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270321-22@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270321T183000
+DTEND;TZID=America/Sao_Paulo:20270321T184500
+SUMMARY:📲 Story: Dia Internacional da Síndrome de Down
+DESCRIPTION:Data comemorativa · Março: Alimentação e Páscoa\n\nMensa
+ gem de inclusão e acompanhamento.\n\nMelhor horário: 18h30.\nPlano com
+ pleto: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia Internacional da Síndrome de Down
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia Internacional da Síndrome de Down
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270324-23@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270324T183000
+DTEND;TZID=America/Sao_Paulo:20270324T184500
+SUMMARY:📲 Story: Enquete: chocolate com que idade?
+DESCRIPTION:Interação · Março: Alimentação e Páscoa\n\nResposta co
+ m a recomendação no story seguinte.\n\nEste usa figurinha: poste pelo 
+ app do Instagram.\n\nMelhor horário: 18h30.\nPlano completo: https://cl
+ aude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Enquete: chocolate com que idade?
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Enquete: chocolate com que idade?
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270325-24@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270325T183000
+DTEND;TZID=America/Sao_Paulo:20270325T184500
+SUMMARY:📲 Story: Feriado de Sexta-feira Santa
+DESCRIPTION:Aviso · Março: Alimentação e Páscoa\n\nAvise como fica o
+  atendimento em 26/03.\n\nMelhor horário: 18h30.\nPlano completo: https
+ ://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Feriado de Sexta-feira Santa
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Feriado de Sexta-feira Santa
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270328-25@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270328T183000
+DTEND;TZID=America/Sao_Paulo:20270328T184500
+SUMMARY:📲 Story: Feliz Páscoa
+DESCRIPTION:Arte pronta · Março: Alimentação e Páscoa\n\nArte de Pá
+ scoa no padrão rosa.\n\nMelhor horário: 18h30.\nPlano completo: https:
+ //claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Feliz Páscoa
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Feliz Páscoa
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270402-26@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270402T183000
+DTEND;TZID=America/Sao_Paulo:20270402T184500
+SUMMARY:📲 Story: Dia Mundial de Conscientização do Autismo
+DESCRIPTION:Data comemorativa · Abril: Abril Azul e vacina da gripe\n\nS
+ inais precoces a observar: olhar\, apontar\, responder ao nome.\n\nMelho
+ r horário: 18h30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YG
+ VsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia Mundial de Conscientização do Autismo
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia Mundial de Conscientização do Autismo
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270407-27@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270407T183000
+DTEND;TZID=America/Sao_Paulo:20270407T184500
+SUMMARY:📲 Story: Dia Mundial da Saúde
+DESCRIPTION:Data comemorativa · Abril: Abril Azul e vacina da gripe\n\nP
+ or que as consultas de rotina importam mesmo sem doença.\n\nMelhor hor
+ ário: 18h30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBu
+ bs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia Mundial da Saúde
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia Mundial da Saúde
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270412-28@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270412T183000
+DTEND;TZID=America/Sao_Paulo:20270412T184500
+SUMMARY:📲 Story: Vacina da gripe
+DESCRIPTION:Campanha · Abril: Abril Azul e vacina da gripe\n\nQuem deve 
+ tomar e onde. Confirme datas com a Secretaria.\n\nMelhor horário: 18h30
+ .\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Vacina da gripe
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Vacina da gripe
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270419-29@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270419T183000
+DTEND;TZID=America/Sao_Paulo:20270419T184500
+SUMMARY:📲 Story: Enquete: já vacinou contra a gripe?
+DESCRIPTION:Interação · Abril: Abril Azul e vacina da gripe\n\nSim / A
+ inda não / Vou esta semana.\n\nEste usa figurinha: poste pelo app do In
+ stagram.\n\nMelhor horário: 18h30.\nPlano completo: https://claude.ai/a
+ rtifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Enquete: já vacinou contra a gripe?
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Enquete: já vacinou contra a gripe?
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270420-30@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270420T183000
+DTEND;TZID=America/Sao_Paulo:20270420T184500
+SUMMARY:📲 Story: Feriado de Tiradentes
+DESCRIPTION:Aviso · Abril: Abril Azul e vacina da gripe\n\nAtendimento e
+ m 21/04.\n\nMelhor horário: 18h30.\nPlano completo: https://claude.ai/a
+ rtifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Feriado de Tiradentes
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Feriado de Tiradentes
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270428-31@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270428T183000
+DTEND;TZID=America/Sao_Paulo:20270428T184500
+SUMMARY:📲 Story: Bastidores: a sala de espera
+DESCRIPTION:Interação · Abril: Abril Azul e vacina da gripe\n\nMostre 
+ o cantinho das crianças.\n\nMelhor horário: 18h30.\nPlano completo: ht
+ tps://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Bastidores: a sala de espera
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Bastidores: a sala de espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270503-32@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270503T183000
+DTEND;TZID=America/Sao_Paulo:20270503T184500
+SUMMARY:📲 Story: Maio Amarelo: cadeirinha no carro
+DESCRIPTION:Data comemorativa · Maio: Dia das Mães e Maio Amarelo\n\nQu
+ al dispositivo usar em cada fase.\n\nMelhor horário: 18h30.\nPlano comp
+ leto: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Maio Amarelo: cadeirinha no carro
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Maio Amarelo: cadeirinha no carro
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270506-33@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270506T183000
+DTEND;TZID=America/Sao_Paulo:20270506T184500
+SUMMARY:📲 Story: Caixinha: o que você queria saber no puerpério?
+DESCRIPTION:Interação · Maio: Dia das Mães e Maio Amarelo\n\nMaterial
+  para as sextas do mês.\n\nEste usa figurinha: poste pelo app do Instag
+ ram.\n\nMelhor horário: 18h30.\nPlano completo: https://claude.ai/artif
+ act/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Caixinha: o que você queria saber no puerpé
+ rio?
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Caixinha: o que você queria saber no puerpéri
+ o?
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270509-34@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270509T183000
+DTEND;TZID=America/Sao_Paulo:20270509T184500
+SUMMARY:📲 Story: Dia das Mães
+DESCRIPTION:Arte pronta · Maio: Dia das Mães e Maio Amarelo\n\nArte de 
+ homenagem.\n\nMelhor horário: 18h30.\nPlano completo: https://claude.ai
+ /artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia das Mães
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia das Mães
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270517-35@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270517T183000
+DTEND;TZID=America/Sao_Paulo:20270517T184500
+SUMMARY:📲 Story: Inverno chegando: bronquiolite
+DESCRIPTION:Educativo · Maio: Dia das Mães e Maio Amarelo\n\nSinais de 
+ alerta na respiração do bebê.\n\nMelhor horário: 18h30.\nPlano compl
+ eto: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Inverno chegando: bronquiolite
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Inverno chegando: bronquiolite
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270526-36@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270526T183000
+DTEND;TZID=America/Sao_Paulo:20270526T184500
+SUMMARY:📲 Story: Feriado de Corpus Christi
+DESCRIPTION:Aviso · Maio: Dia das Mães e Maio Amarelo\n\nAtendimento em
+  27/05.\n\nMelhor horário: 18h30.\nPlano completo: https://claude.ai/ar
+ tifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Feriado de Corpus Christi
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Feriado de Corpus Christi
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270606-37@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270606T183000
+DTEND;TZID=America/Sao_Paulo:20270606T184500
+SUMMARY:📲 Story: Dia Nacional do Teste do Pezinho
+DESCRIPTION:Data comemorativa · Junho: Teste do Pezinho\, festa junina e
+  inverno\n\nQuando fazer e por que não atrasar.\n\nMelhor horário: 18h
+ 30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia Nacional do Teste do Pezinho
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia Nacional do Teste do Pezinho
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270610-38@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270610T183000
+DTEND;TZID=America/Sao_Paulo:20270610T184500
+SUMMARY:📲 Story: Lavagem nasal passo a passo
+DESCRIPTION:Educativo · Junho: Teste do Pezinho\, festa junina e inverno
+ \n\nVídeo curto ou 3 telas numeradas.\n\nMelhor horário: 18h30.\nPlano
+  completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Lavagem nasal passo a passo
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Lavagem nasal passo a passo
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270614-39@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270614T183000
+DTEND;TZID=America/Sao_Paulo:20270614T184500
+SUMMARY:📲 Story: Dia Mundial do Doador de Sangue
+DESCRIPTION:Data comemorativa · Junho: Teste do Pezinho\, festa junina e
+  inverno\n\nConvite para os pais doarem.\n\nMelhor horário: 18h30.\nPla
+ no completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia Mundial do Doador de Sangue
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia Mundial do Doador de Sangue
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270617-40@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270617T183000
+DTEND;TZID=America/Sao_Paulo:20270617T184500
+SUMMARY:📲 Story: Festa junina segura
+DESCRIPTION:Educativo · Junho: Teste do Pezinho\, festa junina e inverno
+ \n\nPipoca e amendoim nos pequenos\, fogos e fogueira.\n\nMelhor horári
+ o: 18h30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4y
+ kyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Festa junina segura
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Festa junina segura
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270623-41@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270623T183000
+DTEND;TZID=America/Sao_Paulo:20270623T184500
+SUMMARY:📲 Story: Enquete: seu filho vai de caipira?
+DESCRIPTION:Interação · Junho: Teste do Pezinho\, festa junina e inver
+ no\n\nStory leve\, para engajar.\n\nEste usa figurinha: poste pelo app d
+ o Instagram.\n\nMelhor horário: 18h30.\nPlano completo: https://claude.
+ ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Enquete: seu filho vai de caipira?
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Enquete: seu filho vai de caipira?
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270628-42@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270628T183000
+DTEND;TZID=America/Sao_Paulo:20270628T184500
+SUMMARY:📲 Story: Febre: quando ir ao pronto-socorro
+DESCRIPTION:Educativo · Junho: Teste do Pezinho\, festa junina e inverno
+ \n\nSinais de alerta em lista curta.\n\nMelhor horário: 18h30.\nPlano c
+ ompleto: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Febre: quando ir ao pronto-socorro
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Febre: quando ir ao pronto-socorro
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270701-43@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270701T183000
+DTEND;TZID=America/Sao_Paulo:20270701T184500
+SUMMARY:📲 Story: Telas nas férias
+DESCRIPTION:Educativo · Julho: Férias e Dia do Pediatra\n\nO tempo de t
+ ela recomendado para cada idade.\n\nMelhor horário: 18h30.\nPlano compl
+ eto: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Telas nas férias
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Telas nas férias
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270708-44@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270708T183000
+DTEND;TZID=America/Sao_Paulo:20270708T184500
+SUMMARY:📲 Story: Viagem: a maletinha de saúde
+DESCRIPTION:Educativo · Julho: Férias e Dia do Pediatra\n\nO que levar\
+ , e combinar remédios com a pediatra.\n\nMelhor horário: 18h30.\nPlano
+  completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Viagem: a maletinha de saúde
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Viagem: a maletinha de saúde
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270715-45@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270715T183000
+DTEND;TZID=America/Sao_Paulo:20270715T184500
+SUMMARY:📲 Story: Caixinha de dúvidas de férias
+DESCRIPTION:Interação · Julho: Férias e Dia do Pediatra\n\nResponda n
+ as sextas seguintes.\n\nEste usa figurinha: poste pelo app do Instagram.
+ \n\nMelhor horário: 18h30.\nPlano completo: https://claude.ai/artifact/
+ Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Caixinha de dúvidas de férias
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Caixinha de dúvidas de férias
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270722-46@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270722T183000
+DTEND;TZID=America/Sao_Paulo:20270722T184500
+SUMMARY:📲 Story: Brincadeiras sem tela
+DESCRIPTION:Educativo · Julho: Férias e Dia do Pediatra\n\n5 ideias sim
+ ples para fazer em casa.\n\nMelhor horário: 18h30.\nPlano completo: htt
+ ps://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Brincadeiras sem tela
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Brincadeiras sem tela
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270727-47@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270727T183000
+DTEND;TZID=America/Sao_Paulo:20270727T184500
+SUMMARY:📲 Story: Dia do Pediatra
+DESCRIPTION:Data comemorativa · Julho: Férias e Dia do Pediatra\n\nBast
+ idor pessoal: por que você escolheu a pediatria.\n\nMelhor horário: 18
+ h30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia do Pediatra
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia do Pediatra
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270728-48@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270728T183000
+DTEND;TZID=America/Sao_Paulo:20270728T184500
+SUMMARY:📲 Story: Dia Mundial contra as Hepatites
+DESCRIPTION:Data comemorativa · Julho: Férias e Dia do Pediatra\n\nA va
+ cina de hepatite B logo ao nascer.\n\nMelhor horário: 18h30.\nPlano com
+ pleto: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia Mundial contra as Hepatites
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia Mundial contra as Hepatites
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270801-49@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270801T183000
+DTEND;TZID=America/Sao_Paulo:20270801T184500
+SUMMARY:📲 Story: Começa o Agosto Dourado
+DESCRIPTION:Data comemorativa · Agosto: Agosto Dourado e Dia dos Pais\n\
+ nSemana Mundial da Amamentação\, de 1 a 7/08.\n\nMelhor horário: 18h3
+ 0.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Começa o Agosto Dourado
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Começa o Agosto Dourado
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270803-50@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270803T183000
+DTEND;TZID=America/Sao_Paulo:20270803T184500
+SUMMARY:📲 Story: Quiz: mitos e verdades da amamentação
+DESCRIPTION:Interação · Agosto: Agosto Dourado e Dia dos Pais\n\n3 afi
+ rmações\, uma por story.\n\nEste usa figurinha: poste pelo app do Inst
+ agram.\n\nMelhor horário: 18h30.\nPlano completo: https://claude.ai/art
+ ifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Quiz: mitos e verdades da amamentação
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Quiz: mitos e verdades da amamentação
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270805-51@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270805T183000
+DTEND;TZID=America/Sao_Paulo:20270805T184500
+SUMMARY:📲 Story: Caixinha: dúvidas de amamentação
+DESCRIPTION:Interação · Agosto: Agosto Dourado e Dia dos Pais\n\nRespo
+ nda ao longo do mês.\n\nEste usa figurinha: poste pelo app do Instagram
+ .\n\nMelhor horário: 18h30.\nPlano completo: https://claude.ai/artifact
+ /Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Caixinha: dúvidas de amamentação
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Caixinha: dúvidas de amamentação
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270808-52@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270808T183000
+DTEND;TZID=America/Sao_Paulo:20270808T184500
+SUMMARY:📲 Story: Dia dos Pais
+DESCRIPTION:Arte pronta · Agosto: Agosto Dourado e Dia dos Pais\n\nArte 
+ de homenagem\, com o papel do pai na amamentação.\n\nMelhor horário: 
+ 18h30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyy
+ W
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia dos Pais
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia dos Pais
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270816-53@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270816T183000
+DTEND;TZID=America/Sao_Paulo:20270816T184500
+SUMMARY:📲 Story: Pega correta: como saber
+DESCRIPTION:Educativo · Agosto: Agosto Dourado e Dia dos Pais\n\nSinais 
+ de que a mamada está boa.\n\nMelhor horário: 18h30.\nPlano completo: h
+ ttps://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Pega correta: como saber
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Pega correta: como saber
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270824-54@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270824T183000
+DTEND;TZID=America/Sao_Paulo:20270824T184500
+SUMMARY:📲 Story: Doação de leite materno
+DESCRIPTION:Educativo · Agosto: Agosto Dourado e Dia dos Pais\n\nComo do
+ ar e onde fica o banco de leite mais próximo.\n\nMelhor horário: 18h30
+ .\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Doação de leite materno
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Doação de leite materno
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270831-55@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270831T183000
+DTEND;TZID=America/Sao_Paulo:20270831T184500
+SUMMARY:📲 Story: Fechamento do Agosto Dourado
+DESCRIPTION:Interação · Agosto: Agosto Dourado e Dia dos Pais\n\nRepos
+ t das melhores respostas do mês.\n\nMelhor horário: 18h30.\nPlano comp
+ leto: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Fechamento do Agosto Dourado
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Fechamento do Agosto Dourado
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270901-56@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270901T183000
+DTEND;TZID=America/Sao_Paulo:20270901T184500
+SUMMARY:📲 Story: Setembro Amarelo
+DESCRIPTION:Data comemorativa · Setembro: Primavera e Setembro Amarelo\n
+ \nSaúde emocional de crianças e adolescentes. Inclua o CVV\, ligue 188
+ .\n\nMelhor horário: 18h30.\nPlano completo: https://claude.ai/artifact
+ /Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Setembro Amarelo
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Setembro Amarelo
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270906-57@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270906T183000
+DTEND;TZID=America/Sao_Paulo:20270906T184500
+SUMMARY:📲 Story: Feriado da Independência
+DESCRIPTION:Aviso · Setembro: Primavera e Setembro Amarelo\n\nAtendiment
+ o em 07/09.\n\nMelhor horário: 18h30.\nPlano completo: https://claude.a
+ i/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Feriado da Independência
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Feriado da Independência
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270910-58@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270910T183000
+DTEND;TZID=America/Sao_Paulo:20270910T184500
+SUMMARY:📲 Story: Dia Mundial de Prevenção do Suicídio
+DESCRIPTION:Data comemorativa · Setembro: Primavera e Setembro Amarelo\n
+ \nSinais de alerta em adolescentes e onde buscar ajuda. CVV 188.\n\nMelh
+ or horário: 18h30.\nPlano completo: https://claude.ai/artifact/Ltg61T9Y
+ GVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia Mundial de Prevenção do Suicídio
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia Mundial de Prevenção do Suicídio
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270915-59@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270915T183000
+DTEND;TZID=America/Sao_Paulo:20270915T184500
+SUMMARY:📲 Story: Caixinha: sono do bebê
+DESCRIPTION:Interação · Setembro: Primavera e Setembro Amarelo\n\nTema
+  campeão de dúvidas.\n\nEste usa figurinha: poste pelo app do Instagra
+ m.\n\nMelhor horário: 18h30.\nPlano completo: https://claude.ai/artifac
+ t/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Caixinha: sono do bebê
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Caixinha: sono do bebê
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270922-60@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270922T183000
+DTEND;TZID=America/Sao_Paulo:20270922T184500
+SUMMARY:📲 Story: Primavera: rinite e alergias
+DESCRIPTION:Educativo · Setembro: Primavera e Setembro Amarelo\n\nComo d
+ iferenciar de resfriado.\n\nMelhor horário: 18h30.\nPlano completo: htt
+ ps://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Primavera: rinite e alergias
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Primavera: rinite e alergias
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270929-61@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270929T183000
+DTEND;TZID=America/Sao_Paulo:20270929T184500
+SUMMARY:📲 Story: Dia Mundial do Coração
+DESCRIPTION:Data comemorativa · Setembro: Primavera e Setembro Amarelo\n
+ \nHábitos de coração saudável desde pequeno.\n\nMelhor horário: 18h
+ 30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia Mundial do Coração
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia Mundial do Coração
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271001-62@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271001T183000
+DTEND;TZID=America/Sao_Paulo:20271001T184500
+SUMMARY:📲 Story: Contagem para o Dia das Crianças
+DESCRIPTION:Interação · Outubro: Mês das Crianças\n\nFigurinha Conta
+ gem regressiva para 12/10.\n\nEste usa figurinha: poste pelo app do Inst
+ agram.\n\nMelhor horário: 18h30.\nPlano completo: https://claude.ai/art
+ ifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Contagem para o Dia das Crianças
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Contagem para o Dia das Crianças
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271005-63@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271005T183000
+DTEND;TZID=America/Sao_Paulo:20271005T184500
+SUMMARY:📲 Story: Brinquedo seguro para cada idade
+DESCRIPTION:Educativo · Outubro: Mês das Crianças\n\nPeças pequenas\,
+  pilhas e ímãs.\n\nMelhor horário: 18h30.\nPlano completo: https://cl
+ aude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Brinquedo seguro para cada idade
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Brinquedo seguro para cada idade
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271012-64@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271012T183000
+DTEND;TZID=America/Sao_Paulo:20271012T184500
+SUMMARY:📲 Story: Dia das Crianças
+DESCRIPTION:Arte pronta · Outubro: Mês das Crianças\n\nArte especial. 
+ Avise o feriado no mesmo dia.\n\nMelhor horário: 18h30.\nPlano completo
+ : https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia das Crianças
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia das Crianças
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271017-65@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271017T183000
+DTEND;TZID=America/Sao_Paulo:20271017T184500
+SUMMARY:📲 Story: Dia Nacional da Vacinação
+DESCRIPTION:Data comemorativa · Outubro: Mês das Crianças\n\nPeça par
+ a conferirem a caderneta.\n\nMelhor horário: 18h30.\nPlano completo: ht
+ tps://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia Nacional da Vacinação
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia Nacional da Vacinação
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271018-66@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271018T183000
+DTEND;TZID=America/Sao_Paulo:20271018T184500
+SUMMARY:📲 Story: Dia do Médico
+DESCRIPTION:Data comemorativa · Outubro: Mês das Crianças\n\nBastidor 
+ e agradecimento às famílias.\n\nMelhor horário: 18h30.\nPlano complet
+ o: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia do Médico
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia do Médico
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271020-67@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271020T183000
+DTEND;TZID=America/Sao_Paulo:20271020T184500
+SUMMARY:📲 Story: Outubro Rosa\, para as mães
+DESCRIPTION:Data comemorativa · Outubro: Mês das Crianças\n\nLembrete 
+ carinhoso de cuidar de si também.\n\nMelhor horário: 18h30.\nPlano com
+ pleto: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Outubro Rosa\, para as mães
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Outubro Rosa\, para as mães
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271101-68@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271101T183000
+DTEND;TZID=America/Sao_Paulo:20271101T184500
+SUMMARY:📲 Story: Feriado de Finados
+DESCRIPTION:Aviso · Novembro: Novembro Roxo: prematuridade\n\nAtendiment
+ o em 02/11.\n\nMelhor horário: 18h30.\nPlano completo: https://claude.a
+ i/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Feriado de Finados
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Feriado de Finados
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271110-69@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271110T183000
+DTEND;TZID=America/Sao_Paulo:20271110T184500
+SUMMARY:📲 Story: Cuidados com o bebê prematuro
+DESCRIPTION:Educativo · Novembro: Novembro Roxo: prematuridade\n\nIdade 
+ corrigida e acompanhamento.\n\nMelhor horário: 18h30.\nPlano completo: 
+ https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Cuidados com o bebê prematuro
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Cuidados com o bebê prematuro
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271114-70@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271114T183000
+DTEND;TZID=America/Sao_Paulo:20271114T184500
+SUMMARY:📲 Story: Dia Mundial do Diabetes
+DESCRIPTION:Data comemorativa · Novembro: Novembro Roxo: prematuridade\n
+ \nSinais na criança: muita sede\, muito xixi\, perda de peso.\n\nMelhor
+  horário: 18h30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGV
+ suBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia Mundial do Diabetes
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia Mundial do Diabetes
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271117-71@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271117T183000
+DTEND;TZID=America/Sao_Paulo:20271117T184500
+SUMMARY:📲 Story: Dia Mundial da Prematuridade
+DESCRIPTION:Data comemorativa · Novembro: Novembro Roxo: prematuridade\n
+ \nArte em homenagem às famílias de prematuros.\n\nMelhor horário: 18h
+ 30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dia Mundial da Prematuridade
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dia Mundial da Prematuridade
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271119-72@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271119T183000
+DTEND;TZID=America/Sao_Paulo:20271119T184500
+SUMMARY:📲 Story: Feriados de 15 e 20/11
+DESCRIPTION:Aviso · Novembro: Novembro Roxo: prematuridade\n\nAvise o at
+ endimento na República e na Consciência Negra.\n\nMelhor horário: 18h
+ 30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Feriados de 15 e 20/11
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Feriados de 15 e 20/11
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271124-73@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271124T183000
+DTEND;TZID=America/Sao_Paulo:20271124T184500
+SUMMARY:📲 Story: Caixinha de dúvidas
+DESCRIPTION:Interação · Novembro: Novembro Roxo: prematuridade\n\nAber
+ ta\, para encher as sextas de dezembro.\n\nEste usa figurinha: poste pel
+ o app do Instagram.\n\nMelhor horário: 18h30.\nPlano completo: https://
+ claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Caixinha de dúvidas
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Caixinha de dúvidas
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271201-74@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271201T183000
+DTEND;TZID=America/Sao_Paulo:20271201T184500
+SUMMARY:📲 Story: Dezembro Laranja
+DESCRIPTION:Data comemorativa · Dezembro: Dezembro Laranja e festas\n\nP
+ rotetor solar e horário de sol para cada idade.\n\nMelhor horário: 18h
+ 30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Dezembro Laranja
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Dezembro Laranja
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271207-75@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271207T183000
+DTEND;TZID=America/Sao_Paulo:20271207T184500
+SUMMARY:📲 Story: Festas seguras
+DESCRIPTION:Educativo · Dezembro: Dezembro Laranja e festas\n\nEnfeites 
+ pequenos\, pilhas tipo botão e ímãs longe das crianças.\n\nMelhor ho
+ rário: 18h30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuB
+ ubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Festas seguras
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Festas seguras
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271213-76@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271213T183000
+DTEND;TZID=America/Sao_Paulo:20271213T184500
+SUMMARY:📲 Story: Caixinha: viagem de fim de ano
+DESCRIPTION:Interação · Dezembro: Dezembro Laranja e festas\n\nRespond
+ a até o dia 20.\n\nEste usa figurinha: poste pelo app do Instagram.\n\n
+ Melhor horário: 18h30.\nPlano completo: https://claude.ai/artifact/Ltg6
+ 1T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Caixinha: viagem de fim de ano
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Caixinha: viagem de fim de ano
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271217-77@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271217T183000
+DTEND;TZID=America/Sao_Paulo:20271217T184500
+SUMMARY:📲 Story: Recesso de fim de ano
+DESCRIPTION:Aviso · Dezembro: Dezembro Laranja e festas\n\nHorários de 
+ atendimento e contato para urgências.\n\nMelhor horário: 18h30.\nPlano
+  completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Recesso de fim de ano
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Recesso de fim de ano
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271224-78@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271224T183000
+DTEND;TZID=America/Sao_Paulo:20271224T184500
+SUMMARY:📲 Story: Feliz Natal
+DESCRIPTION:Arte pronta · Dezembro: Dezembro Laranja e festas\n\nReutili
+ ze a arte de Natal deste ano: ela não tem data.\n\nArte pronta: "Story 
+ Natal 2026".\n\nMelhor horário: 18h30.\nPlano completo: https://claude.
+ ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Feliz Natal
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Feliz Natal
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271229-79@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271229T183000
+DTEND;TZID=America/Sao_Paulo:20271229T184500
+SUMMARY:📲 Story: Retrospectiva 2027
+DESCRIPTION:Interação · Dezembro: Dezembro Laranja e festas\n\nOs mome
+ ntos do consultório no ano.\n\nMelhor horário: 18h30.\nPlano completo:
+  https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Retrospectiva 2027
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Retrospectiva 2027
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20271231-80@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20271231T183000
+DTEND;TZID=America/Sao_Paulo:20271231T184500
+SUMMARY:📲 Story: Feliz 2028
+DESCRIPTION:Arte pronta · Dezembro: Dezembro Laranja e festas\n\nUse a a
+ rte de Ano Novo trocando o ano.\n\nMelhor horário: 18h30.\nPlano comple
+ to: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Feliz 2028
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Feliz 2028
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270104-81@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270104T183000
+DTEND;TZID=America/Sao_Paulo:20270104T184500
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20271231T235959Z
+SUMMARY:📲 Story: Segunda: Dica da semana
+DESCRIPTION:Uma dica prática de saúde infantil\, em 1 ou 2 telas.\n\nS
+ ó poste se não houver data especial no mesmo dia.\nMelhor horário: 18
+ h30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Segunda: Dica da semana
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Segunda: Dica da semana
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270106-82@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270106T183000
+DTEND;TZID=America/Sao_Paulo:20270106T184500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20271231T235959Z
+SUMMARY:📲 Story: Quarta: Interação
+DESCRIPTION:Enquete\, quiz ou caixinha de perguntas (poste pelo app\, por
+  causa da figurinha).\n\nSó poste se não houver data especial no mesmo
+  dia.\nMelhor horário: 18h30.\nPlano completo: https://claude.ai/artifa
+ ct/Ltg61T9YGVsuBubs4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Quarta: Interação
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Quarta: Interação
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270108-83@saude-infantil
+DTSTAMP:20261219T120000Z
+DTSTART;TZID=America/Sao_Paulo:20270108T183000
+DTEND;TZID=America/Sao_Paulo:20270108T184500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20271231T235959Z
+SUMMARY:📲 Story: Sexta: Você perguntou
+DESCRIPTION:Responda 2 ou 3 dúvidas que chegaram na caixinha ou no direc
+ t.\n\nSó poste se não houver data especial no mesmo dia.\nMelhor horá
+ rio: 18h30.\nPlano completo: https://claude.ai/artifact/Ltg61T9YGVsuBubs
+ 4ykyyW
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hora de postar: Sexta: Você perguntou
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Postar agora: Sexta: Você perguntou
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
