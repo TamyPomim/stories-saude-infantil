@@ -37,12 +37,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:story-20270101-1@saude-infantil
 DTSTAMP:20261219T120000Z
-DTSTART;TZID=America/Sao_Paulo:20270101T100000
-DTEND;TZID=America/Sao_Paulo:20270101T101500
+DTSTART;TZID=America/Sao_Paulo:20261231T180000
+DTEND;TZID=America/Sao_Paulo:20261231T181500
 SUMMARY:📲 Story: Feliz 2027
 DESCRIPTION:Arte pronta · Janeiro: Verão e Teste do Olhinho\n\nA arte d
  e Ano Novo já está pronta. Poste logo cedo.\n\nArte pronta: "Story Ano
-  Novo 2027".\n\nMelhor horário: 10h00.\nPlano completo: https://claude.
+  Novo 2027".\n\nMelhor horário: 18h00.\nPlano completo: https://claude.
  ai/artifact/Ltg61T9YGVsuBubs4ykyyW
 BEGIN:VALARM
 ACTION:DISPLAY

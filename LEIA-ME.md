@@ -15,7 +15,7 @@ A Dra. Tamirys deu autonomia a Claude para publicar os stories dela (19/12/2026)
 | Data | Story | Arte | Tarefa |
 |---|---|---|---|
 | 25/12/2026 10h | Feliz Natal | artes/2026-12-25-natal.jpg | trig_01649TaHrUdytTcsHhEhiti5 |
-| 01/01/2027 10h | Feliz 2027 | artes/2027-01-01-ano-novo.jpg | trig_01M7eBW4UWGTr4AAudnCaZBr |
+| 31/12/2026 18h | Feliz 2027 | artes/2027-01-01-ano-novo.jpg | trig_01M7eBW4UWGTr4AAudnCaZBr |
 
 ## Lembretes
 - `Stories Saude Infantil 2027.ics`: 84 lembretes (Natal 2026 + ano de 2027), para importar no Google Agenda.
